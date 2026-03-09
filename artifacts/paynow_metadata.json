@@ -1,0 +1,97 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "check_transaction",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "payer_add",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "payee_add",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount_transfer",
+						"type": "uint256"
+					}
+				],
+				"name": "weixin",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/dsai pt3/paynow.sol": "paynow"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/dsai pt3/paynow.sol": {
+			"keccak256": "0xa07869da423fab9f7ce3adb85a71a43657c58fade52f94a09c84d6be539fa97a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0c8509ed8534b214e4d4c279d10d14829e3c40c6537bb4bcc860b7f1acd189be",
+				"dweb:/ipfs/QmTmC9zsPfkSgAWieLkzonyFDviby8fd9o1LHvT2EVVpc6"
+			]
+		}
+	},
+	"version": 1
+}
